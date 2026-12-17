@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-143006-2F36-ErdosInfinitelyManyCommonSigmaAndTotientValues",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "567cf6eca956a6633bff5c16b2847bbea44fc443f910a3adf1ec45ca69cfe0bb",
+      "source": {
+        "revision": "38bdad9319fd4700910beb1d3aa0d923dbe41f55",
+        "path": "README.md",
+        "sha256": "c2f45f13e271a930ba8a9443437c69a1143a7f84fbd73c9180f62324fcdbea5c",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 172 (PDF p. 2), first of the three questions at the end of the page.",
+        "prior_credit": "Erdős stated the question on printed page 172 in 1959 and restated it in 1974. Schinzel and Sierpiński discussed the same unconditional question on printed page 198 in 1958 and treated a stronger result under Hypothesis H. Ford, Luca and Pomerance establish the unconditional infinitude of common values in Theorem 1."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$, let $\\sigma(n)$ be the sum of its positive divisors. For a positive integer $m$, let $\\varphi(m)$ be Euler’s totient, the number of integers from 1 to $m$ that are coprime to $m$.\n\n$$\n\\sigma(n)=\\sum_{d\\mid n}d,\\qquad \\varphi(m)=\\#\\{k\\in\\mathbb{Z}:1\\le k\\le m,\\ \\gcd(k,m)=1\\}.\n$$\n\nAre there infinitely many distinct pairs $(n,m)$ with $\\sigma(n)=\\varphi(m)$? Equivalently, do these two functions have infinitely many distinct common values? Each fixed value has only finitely many positive preimages under either function.",
+          "title": "Infinitely many common values of the sum-of-divisors function and Euler’s totient function",
+          "value": "The statement gives a precise target for deciding whether the sum-of-divisors function and Euler’s totient have infinitely many common values by counting distinct positive input pairs."
+        },
+        "zh": {
+          "statement": "设 $n$ 是正整数，记 $\\sigma(n)$ 为 $n$ 的所有正因子之和。设 $m$ 是正整数，记 $\\varphi(m)$ 为欧拉函数在 $m$ 处的值，即从 1 到 $m$ 且与 $m$ 互素的整数个数。\n\n$$\n\\sigma(n)=\\sum_{d\\mid n}d,\\qquad \\varphi(m)=\\#\\{k\\in\\mathbb{Z}:1\\le k\\le m,\\ \\gcd(k,m)=1\\}.\n$$\n\n满足 $\\sigma(n)=\\varphi(m)$ 的不同数对 $(n,m)$ 是否有无穷多组？等价地，这两个函数是否有无穷多个不同的公共值？对任一固定值，两个函数各自的正整数原像都只有有限个。",
+          "title": "因子和函数与欧拉函数有无穷多个公共值",
+          "value": "该命题通过满足等式的不同正整数对来刻画两个函数的公共值是否有无穷多个，为这一问题固定了明确的形式化目标。"
+        }
+      }
+    }
+  }
 }
